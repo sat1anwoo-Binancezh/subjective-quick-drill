@@ -6,7 +6,7 @@
 <p id="status">正在打开主观题速刷…</p>
 <script>
 (async () => {
-  const files = ["page-000.bin", "page-001.bin", "page-002.bin", "page-003.bin", "page-004.bin", "page-005.bin", "page-006.bin", "page-007.bin", "page-008.bin", "page-009.bin", "page-010.bin", "page-011.bin", "page-012.bin", "page-013.bin", "page-014.bin"];
+  const files = ["study-292f609c6003-00.bin", "study-292f609c6003-01.bin", "study-292f609c6003-02.bin", "study-292f609c6003-03.bin", "study-292f609c6003-04.bin", "study-292f609c6003-05.bin", "study-292f609c6003-06.bin", "study-292f609c6003-07.bin", "study-292f609c6003-08.bin", "study-292f609c6003-09.bin", "study-292f609c6003-10.bin", "study-292f609c6003-11.bin", "study-292f609c6003-12.bin", "study-292f609c6003-13.bin", "study-292f609c6003-14.bin"];
   const blocks = await Promise.all(files.map(async name => {
     const result = await fetch(name);
     if (!result.ok) throw new Error(name);
