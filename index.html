@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主观题速刷</title>
+<p id="status">正在打开主观题速刷…</p>
+<script>
+(async () => {
+  const files = ["page-000.bin", "page-001.bin", "page-002.bin", "page-003.bin", "page-004.bin", "page-005.bin", "page-006.bin", "page-007.bin", "page-008.bin", "page-009.bin", "page-010.bin", "page-011.bin", "page-012.bin", "page-013.bin", "page-014.bin"];
+  const blocks = await Promise.all(files.map(async name => {
+    const result = await fetch(name);
+    if (!result.ok) throw new Error(name);
+    return result.arrayBuffer();
+  }));
+  const gzip = new Blob(blocks);
+  const html = await new Response(gzip.stream().pipeThrough(new DecompressionStream('gzip'))).text();
+  document.open();
+  document.write(html);
+  document.close();
+})().catch(() => {
+  document.getElementById('status').textContent = '页面加载失败，请刷新重试。';
+});
+</script>
+</html>
