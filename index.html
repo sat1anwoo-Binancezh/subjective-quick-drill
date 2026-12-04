@@ -6,7 +6,7 @@
 <p id="status">正在打开主观题速刷…</p>
 <script>
 (async () => {
-  const files = ["study-b498b08a4a73-00.bin", "study-b498b08a4a73-01.bin", "study-b498b08a4a73-02.bin", "study-b498b08a4a73-03.bin", "study-b498b08a4a73-04.bin", "study-b498b08a4a73-05.bin", "study-b498b08a4a73-06.bin", "study-b498b08a4a73-07.bin", "study-b498b08a4a73-08.bin", "study-b498b08a4a73-09.bin", "study-b498b08a4a73-10.bin", "study-b498b08a4a73-11.bin", "study-b498b08a4a73-12.bin", "study-b498b08a4a73-13.bin", "study-b498b08a4a73-14.bin", "study-b498b08a4a73-15.bin", "study-b498b08a4a73-16.bin", "study-b498b08a4a73-17.bin", "study-b498b08a4a73-18.bin", "study-b498b08a4a73-19.bin"];
+  const files = ["study-fdf5e9232bf2-00.bin", "study-fdf5e9232bf2-01.bin", "study-fdf5e9232bf2-02.bin", "study-fdf5e9232bf2-03.bin", "study-fdf5e9232bf2-04.bin", "study-fdf5e9232bf2-05.bin", "study-fdf5e9232bf2-06.bin", "study-fdf5e9232bf2-07.bin", "study-fdf5e9232bf2-08.bin", "study-fdf5e9232bf2-09.bin", "study-fdf5e9232bf2-10.bin", "study-fdf5e9232bf2-11.bin", "study-fdf5e9232bf2-12.bin", "study-fdf5e9232bf2-13.bin", "study-fdf5e9232bf2-14.bin", "study-fdf5e9232bf2-15.bin", "study-fdf5e9232bf2-16.bin", "study-fdf5e9232bf2-17.bin", "study-fdf5e9232bf2-18.bin", "study-fdf5e9232bf2-19.bin"];
   const blocks = await Promise.all(files.map(async name => {
     const result = await fetch(name);
     if (!result.ok) throw new Error(name);
